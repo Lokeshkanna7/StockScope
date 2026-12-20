@@ -4,6 +4,10 @@
 
 StockScope is a project intended to explore the integration of financial data engineering, natural language processing, semantic retrieval and quantitative equity valuation. The public repository currently contains documentation and a license only; no executable implementation is available here.
 
+## First acceptance criterion
+
+Given a fictional price file with two records for the same symbol and date, specify which row wins and how the conflict is logged. A repeat import should leave the same result. This is a proposed test for the first implementation. There are no runnable commands yet.
+
 ## Proposed architecture
 
 The following is a conceptual design, not an implemented system.
@@ -65,4 +69,4 @@ This project is intended for research and education, not personalized investment
 
 See [LICENSE](LICENSE) for license terms.
 
-**Author:** [Lokesh Kanna Rajaram](https://github.com/Lokeshkanna7)
+[Lokesh Kanna Rajaram](https://github.com/Lokeshkanna7) · [LinkedIn](https://www.linkedin.com/in/lokeshkannarajaram/) · [Portfolio](https://lokeshkanna7.github.io/Lokesh-kanna-rajaram/)
